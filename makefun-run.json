@@ -1,0 +1,20 @@
+{
+  "format": "makefun-run/1",
+  "competition_title": "Lock the Character, Lock the Look",
+  "competition_slug": "u-jackxyz72-lock-the-character-lock-the-look-5384e976",
+  "repo_slug": "makefun-lock-character",
+  "entrypoint": "main.py",
+  "output": "entry.txt",
+  "build": {
+    "command": "python3 main.py",
+    "exit_code": 0
+  },
+  "declared": {
+    "harness": "Muse",
+    "provider": "meta",
+    "model": "Muse Spark",
+    "effort": "default",
+    "instructions": "Shaw confirmed submission of the priority 10 free entries; no payment, no stake"
+  },
+  "handed_over": "Muse session record is held by the Muse app; this run record summarizes the build for bundle upload."
+}

@@ -2,6 +2,17 @@
 
 A compact production playbook for keeping an AI character identical
 across shots: lock anchors first, then reuse them verbatim every shot.
+
+The discipline behind the five steps:
+- Identity is a block of text you repeat, not a hope you re-roll.
+- Reference sheets beat single portraits; sides and expressions matter.
+- Palette hex values stop the wardrobe drifting between scenes.
+- The negative list names the failures you have already seen once.
+- Continuity is a list you maintain, wardrobe, props, and backgrounds.
+- Chaining last frame to first frame hides the cut between shots.
+- One voice profile, timed to lip-sync, sells the same person.
+- QC is a pass, not a vibe: flicker, hands, frame rate, export size.
+- When drift appears, raise reference weight before rewriting prompts.
 """
 import os
 
